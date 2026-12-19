@@ -163,6 +163,18 @@ Bem-vindo ao outro lado do 777.
 </footer>
 
 <script>
+    function entrar() {
+    const codigo = document.getElementById("codigo").value;
+    const resposta = document.getElementById("resposta");
+
+    if (codigo === "777") {
+        resposta.innerHTML = "🔓 ACESSO LIBERADO! BEM-VINDO AO LADO SECRETO.";
+        resposta.style.color = "#d8b45c";
+    } else {
+        resposta.innerHTML = "❌ CÓDIGO INCORRETO. TENTE NOVAMENTE.";
+        resposta.style.color = "#cc3333";
+    }
+    }
 function revelar() {
     const segredo = document.getElementById("segredo");
 
