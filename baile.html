@@ -125,9 +125,27 @@ NEM TUDO É O QUE PARECE
 Algumas portas só se abrem para quem tem curiosidade.
 </p>
 
-<button onclick="revelar()">
-REVELAR O SEGREDO
+<h3 style="color:#d8b45c; margin-top:30px;">
+A PORTA ESTÁ FECHADA
+</h3>
+
+<p style="color:#999; margin:15px;">
+Descubra o código para entrar.
+</p>
+
+<input id="codigo" type="password"
+placeholder="Digite o código"
+style="padding:14px; background:#151515;
+border:1px solid #b28b3d; color:white;
+text-align:center;">
+
+<br>
+
+<button onclick="entrar()">
+DESBLOQUEAR
 </button>
+
+<p id="resposta" style="margin-top:20px;"></p>
 
 <div id="segredo">
 <h2>VOCÊ ENCONTROU!</h2>
