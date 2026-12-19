@@ -54,6 +54,31 @@ body {
 
 .botao-entrada:active {
   }
+  
+.botao-entrada:active::after {
+    content: "";
+    position: absolute;
+    inset: -15px;
+    border: 2px solid #ffd700;
+    border-radius: 20px;
+    box-shadow:
+        0 0 15px #ffd700,
+        0 0 35px #ffae00;
+    animation: portal 0.7s ease-out;
+    pointer-events: none;
+}
+
+@keyframes portal {
+    from {
+        transform: scale(0.5);
+        opacity: 1;
+    }
+    to {
+        transform: scale(1.8);
+        opacity: 0;
+    }
+}
+
 .banner-wrap {
     overflow: hidden;
 }
