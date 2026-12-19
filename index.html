@@ -157,7 +157,9 @@ footer {
 <div class="banner-wrap">
   <img class="banner" src="file_00000000fba4820e82b17d04447aee95.png" alt="Baile do Bruxo 777">
 
-  <a class="botao-entrada" href="baile.html" aria-label="Entrar no baile"></a>
+  <a class="botao-entrada" href="baile.html"
+onclick="event.preventDefault(); setTimeout(() => window.location.href=this.href, 800);"
+aria-label="Entrar no baile"></a>
 </div>
 
 <section>
