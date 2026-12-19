@@ -66,10 +66,26 @@ p {
 }
 
 .numero {
-  font-size: 55px;
+  font-size: 75px;
   color: #d4af37;
   font-weight: bold;
   margin: 35px;
+  text-shadow:
+    0 0 10px #d4af37,
+    0 0 25px #b8860b,
+    0 0 45px #ffd700;
+  animation: brilho 2s infinite alternate;
+}
+
+@keyframes brilho {
+  from {
+    opacity: 0.65;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.08);
+  }
 }
 
 footer {
