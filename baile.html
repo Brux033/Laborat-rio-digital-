@@ -1,1 +1,160 @@
 
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O Lado Secreto 777</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    text-align: center;
+}
+
+header {
+    padding: 22px;
+    border-bottom: 1px solid #9b762c;
+    letter-spacing: 4px;
+    color: #d8b45c;
+    font-size: 13px;
+}
+
+.container {
+    padding: 65px 20px 35px;
+}
+
+.numero {
+    font-size: 85px;
+    font-weight: bold;
+    color: #d7ad49;
+    text-shadow: 0 0 25px #9b762c;
+    letter-spacing: 12px;
+    animation: brilho 3s infinite alternate;
+}
+
+@keyframes brilho {
+    from { text-shadow: 0 0 10px #9b762c; }
+    to { text-shadow: 0 0 35px #ffcc55; }
+}
+
+h1 {
+    font-size: 25px;
+    letter-spacing: 5px;
+    margin-top: 15px;
+}
+
+.subtitulo {
+    color: #999;
+    margin-top: 15px;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.linha {
+    width: 65px;
+    height: 2px;
+    background: #b28b3d;
+    margin: 30px auto;
+}
+
+button {
+    background: transparent;
+    border: 1px solid #c49b45;
+    color: #e4bd68;
+    padding: 15px 28px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:active {
+    background: #c49b45;
+    color: black;
+}
+
+#segredo {
+    display: none;
+    margin: 35px auto 0;
+    max-width: 330px;
+    border: 1px solid #6d5427;
+    padding: 25px;
+    background: #111;
+    color: #d9bd7c;
+    line-height: 1.8;
+}
+
+footer {
+    color: #555;
+    font-size: 11px;
+    letter-spacing: 2px;
+    padding: 40px 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+BAILE DO BRUXO • ACESSO ESPECIAL
+</header>
+
+<main class="container">
+
+<div class="numero">777</div>
+
+<h1>O LADO SECRETO</h1>
+
+<p class="subtitulo">
+NEM TUDO É O QUE PARECE
+</p>
+
+<div class="linha"></div>
+
+<p style="color:#aaa; font-size:14px;">
+Algumas portas só se abrem para quem tem curiosidade.
+</p>
+
+<button onclick="revelar()">
+REVELAR O SEGREDO
+</button>
+
+<div id="segredo">
+<h2>VOCÊ ENCONTROU!</h2>
+<p>
+O mistério está apenas começando.
+<br>
+Bem-vindo ao outro lado do 777.
+</p>
+</div>
+
+</main>
+
+<footer>
+777 • UMA EXPERIÊNCIA DIFERENTE
+</footer>
+
+<script>
+function revelar() {
+    const segredo = document.getElementById("segredo");
+
+    if (segredo.style.display === "block") {
+        segredo.style.display = "none";
+    } else {
+        segredo.style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
