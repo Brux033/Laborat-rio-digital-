@@ -26,10 +26,24 @@ body {
   margin: 0 auto;
   border-bottom: 2px solid #d4af37;
   box-shadow: 0 0 30px #8a6200;
+  .banner-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.botao-entrada {
+  position: absolute;
+  left: 27%;
+  top: 77%;
+  width: 46%;
+  height: 10%;
+  cursor: pointer;
+}
 }
 
 main {
   padding: 35px 15px;
+  
 }
 
 h1 {
@@ -62,21 +76,27 @@ footer {
 </head>
 
 <body>
+  
+<main id="entrada">
 
-<img class="banner" src="file_00000000fba4820e82b17d04447aee95.png" alt="Baile do Bruxo 777">
+<div class="banner-wrap">
+  <img class="banner" src="file_00000000fba4820e82b17d04447aee95.png" alt="Baile do Bruxo 777">
 
-<main>
+  <a class="botao-entrada" href="#entrada" aria-label="Entrar no baile"></a>
+</div>
+
+<section>
 <h1>O BAILE COMEÇOU...</h1>
 
 <div class="numero">777</div>
 
 <p>Bem-vindo ao universo do Bruxo.</p>
-</main>
+</section>
 
 <footer>
 777 • BAILE DO BRUXO • 777
 </footer>
-
+</main>
 </body>
 </html>
 
